@@ -3,11 +3,11 @@ Passionate Web Developer with expertise in front-end and back-end technologies. 
 
 
 ## 🌐 Socials:
-[![LinkedIn]
+[[LinkedIn]
 (https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ibrahim ghani)
-[![Mastodon]
+[[Mastodon]
 (https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Ibrahim Ghani)
-[![email]
+[[Email]
 (https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ibrahimghani030@gmail.com) 
 
 # 💻 Tech Stack:
